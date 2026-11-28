@@ -18,6 +18,7 @@ For FMDA to acquire and store fuel moisture RAWS data, it uses an add-on that ne
 ```bash
 cd src/ingest
 git clone https://github.com/wirc-sjsu/SynopticDB
+cd ../..
 ```
 
 
