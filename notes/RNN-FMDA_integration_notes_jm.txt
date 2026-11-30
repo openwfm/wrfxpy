@@ -3,7 +3,7 @@
 Jonathon's code at f2b5541070d8580 with small changes in docs/rnn_integration.md by jm
 
 Wrfxpy branch dev_fmda_JH 
-wrfxpy-v3.2 is ahead of it
+dshield-v3.2 is ahead of it
 
 following wrfxpy-v3.2 docs/rnn_integration.md
 
