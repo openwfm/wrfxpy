@@ -1,0 +1,37 @@
+2026-11-29
+
+Jonathon's code at f2b5541070d8580 with small changes in docs/rnn_integration.md by jm
+
+Wrfxpy branch dev_fmda_JH 
+wrfxpy-v3.2 is ahead of it
+
+following wrfxpy-v3.2 docs/rnn_integration.md
+
+Unclear cwd in the recipe (changes) esp. for git clone in several places
+
+Tested in /home/dshield/dshield-proj/wrfxpy-v3.2 as dshield
+
+The additional tests check ... unclear, 
+
+Running ./hrrr_cycler.sh a 42 -124.6 45 -119.4
+
+/home/dshield/miniforge3/envs/wrfx_ml/lib/python3.12/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator StandardScaler from version 1.7.1 when using version 1.9.1. This might lead to breaking code or invalid results.
+
+- This should be fixed
+
+UserWarning: map making not available without Brian's cartopy_tools
+
+Running:
+For a small test domain, run:
+```bash
+./hrrr_cycler.sh a 42 -124.6 45 -119.4
+```
+Runs ok
+
+Trying ./hrrr_cycler.sh a
+Runs ok
+
+Was rnn-DOMAIN-YYYYMMDD-HH.geo tested to run WRF-SFIRE from?
+Is there a plan to follow yet?
+
+
