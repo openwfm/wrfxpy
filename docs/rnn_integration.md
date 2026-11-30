@@ -65,17 +65,18 @@ The `ml_fmda` git project is a larger code base with support for data retrieval 
 git clone https://github.com/openwfm/ml_fmda.git
 cd ml_fmda
 git checkout main 
+cd ..
 ```
 
 
 ### 2. Build the Conda Environment
-
+2
 It is strongly recommended you build this environment from scratch, rather than appending `tensorflow` to an existing conda environment that works with `wrfxpy`. 
 
 TODO: test a more elegant build recipe, but this works as of Oct 14 2026 so I don't want to touch it
 
 ```bash
-conda create -n wrfx_ml --override-channels -c conda-forge python=3.12
+conda create -n wrfx_ml --override-channels -c conda-forge python=3.12 -y
 conda activate wrfx_ml
 conda config --env --set channel_priority strict
 
@@ -85,7 +86,7 @@ conda install -c conda-forge \
     f90nml lxml pytz pandas scipy numpy \
     basemap paramiko dill psutil flask wgrib2 \
     toml "synopticpy=2024.9.0" \
-    scikit-learn pyyaml joblib pyarrow shapely pytest
+    scikit-learn pyyaml joblib pyarrow shapely pytest -y
 
 conda install -c conda-forge "tensorflow=2.21"
 python -m pip install python-cmr
@@ -142,7 +143,7 @@ Once the pretrained model weights are extracted, update a configuration file tha
 cp etc/rnn_cycler.json.initial etc/rnn_cycler.json
 ```
 
-Update the paths
+Update the paths in etc/rnn_cycler.json
 ```bash
     "rnn_model_path": "/path/to/fm10_source_model",
     "transfer_path": "/path/to/fm_target_models"
