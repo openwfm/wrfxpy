@@ -489,7 +489,7 @@ def fmda_advance_region(cycle, cfg, rtma, wksp_path, lookback_length, meso_token
     try:
         dont_have_vars, have_vars = rtma.retrieve_rtma(cycle)
         assert not dont_have_vars
-    except AssertionError or ValueError as e:
+    except (AssertionError, ValueError) as e:
         logging.warning('CYCLER could not find useable cycle.')
         logging.error(e)
         logging.warning('CYCLER copying previous post-processing.')
